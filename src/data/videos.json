@@ -1,0 +1,90 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "title": "JJK Speed Edit - Gojo Awakening",
+      "anime": "jjk",
+      "thumbnail": "/images/thumbnails/jjk-edit-1.jpg",
+      "videoUrl": "https://youtube.com/watch?v=dQw4w9WgXcQ",
+      "views": "2.5K",
+      "uploadDate": "2024-08-15",
+      "featured": true,
+      "duration": "0:45",
+      "description": "Epic Gojo awakening scene with sick beat drops",
+      "tags": ["gojo", "awakening", "beat-sync", "purple-effects"]
+    },
+    {
+      "id": 2,
+      "title": "Demon Slayer - Tanjiro vs Rui",
+      "anime": "demon-slayer",
+      "thumbnail": "/images/thumbnails/demon-slayer-edit-1.jpg",
+      "videoUrl": "https://youtube.com/watch?v=dQw4w9WgXcQ",
+      "views": "1.8K",
+      "uploadDate": "2024-08-10",
+      "featured": false,
+      "duration": "1:02",
+      "description": "Water breathing forms with perfect music sync",
+      "tags": ["tanjiro", "water-breathing", "cinematic"]
+    },
+    {
+      "id": 3,
+      "title": "Blue Lock - Isagi's Evolution",
+      "anime": "blue-lock",
+      "thumbnail": "/images/thumbnails/blue-lock-edit-1.jpg",
+      "videoUrl": "https://youtube.com/watch?v=dQw4w9WgXcQ",
+      "views": "3.2K",
+      "uploadDate": "2024-08-20",
+      "featured": true,
+      "duration": "0:38",
+      "description": "Isagi's goal evolution with trap beats",
+      "tags": ["isagi", "evolution", "football", "trap-beats"]
+    },
+    {
+      "id": 4,
+      "title": "Naruto - Pain vs Naruto AMV",
+      "anime": "naruto",
+      "thumbnail": "/images/thumbnails/naruto-edit-1.jpg",
+      "videoUrl": "https://youtube.com/watch?v=dQw4w9WgXcQ",
+      "views": "4.1K",
+      "uploadDate": "2024-07-28",
+      "featured": false,
+      "duration": "1:15",
+      "description": "Epic Pain arc with emotional soundtrack",
+      "tags": ["pain", "naruto", "emotional", "epic"]
+    },
+    {
+      "id": 5,
+      "title": "DBZ - Goku Ultra Instinct",
+      "anime": "dbz",
+      "thumbnail": "/images/thumbnails/dbz-edit-1.jpg",
+      "videoUrl": "https://youtube.com/watch?v=dQw4w9WgXcQ",
+      "views": "5.7K",
+      "uploadDate": "2024-07-15",
+      "featured": true,
+      "duration": "0:52",
+      "description": "Ultra Instinct transformation with phonk music",
+      "tags": ["goku", "ultra-instinct", "transformation", "phonk"]
+    },
+    {
+      "id": 6,
+      "title": "JJK - Sukuna Malevolent Shrine",
+      "anime": "jjk",
+      "thumbnail": "/images/thumbnails/jjk-edit-2.jpg",
+      "videoUrl": "https://youtube.com/watch?v=dQw4w9WgXcQ",
+      "views": "3.8K",
+      "uploadDate": "2024-08-25",
+      "featured": false,
+      "duration": "0:41",
+      "description": "Sukuna's domain expansion with dark aesthetics",
+      "tags": ["sukuna", "domain-expansion", "dark", "malevolent-shrine"]
+    }
+  ],
+  "stats": {
+    "totalVideos": 6,
+    "totalViews": "21.1K",
+    "totalSubscribers": 171,
+    "channelViews": "50K",
+    "lastUpdated": "2024-08-25"
+  }
+}
+

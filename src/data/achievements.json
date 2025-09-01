@@ -1,0 +1,92 @@
+{
+  "achievements": [
+    {
+      "id": 1,
+      "title": "CBSE Inter-School Football Champion 2024",
+      "category": "football",
+      "date": "2024-06-15",
+      "description": "Led team to victory in CBSE Inter-School Football Tournament with 7 goals in 5 matches",
+      "image": "/images/achievements/football-champion.jpg",
+      "stats": {
+        "goals": 7,
+        "matches": 5,
+        "assists": 3,
+        "position": "Forward"
+      },
+      "teamMembers": [
+        "Arjun Kumar (Captain)",
+        "Rohit Sharma (Midfielder)",
+        "Vikram Singh (Defender)",
+        "Amit Patel (Goalkeeper)"
+      ],
+      "featured": true,
+      "medal": "gold",
+      "venue": "DPS Sports Complex"
+    },
+    {
+      "id": 2,
+      "title": "YouTube Creator - 50K Channel Views",
+      "category": "youtube",
+      "date": "2024-08-20",
+      "description": "Reached 50,000 total channel views with anime speed edits",
+      "image": "/images/achievements/youtube-milestone.jpg",
+      "stats": {
+        "subscribers": 171,
+        "totalViews": "50K",
+        "videos": 25,
+        "avgViews": "2K"
+      },
+      "milestones": [
+        "First 1K views - July 2024",
+        "100 subscribers - August 2024", 
+        "Most popular video: 5.7K views"
+      ],
+      "featured": true,
+      "medal": "silver",
+      "platform": "YouTube"
+    },
+    {
+      "id": 3,
+      "title": "Best Editor - School Media Club",
+      "category": "editing",
+      "date": "2024-05-10",
+      "description": "Awarded Best Video Editor in annual school media competition",
+      "image": "/images/achievements/school-award.jpg",
+      "stats": {
+        "projects": 8,
+        "competitions": 3,
+        "winRate": "100%",
+        "category": "Digital Media"
+      },
+      "featured": false,
+      "medal": "gold",
+      "venue": "St. Xavier's School"
+    },
+    {
+      "id": 4,
+      "title": "Regional Football Qualifier",
+      "category": "football",
+      "date": "2024-04-22",
+      "description": "Qualified for state-level championship with hat-trick performance",
+      "image": "/images/achievements/regional-qualifier.jpg",
+      "stats": {
+        "goals": 3,
+        "matches": 1,
+        "saves": 0,
+        "position": "Forward"
+      },
+      "featured": false,
+      "medal": "bronze",
+      "venue": "Regional Sports Ground"
+    }
+  ],
+  "stats": {
+    "totalAchievements": 4,
+    "footballTournaments": 2,
+    "editingAwards": 1,
+    "youtubeMillestones": 1,
+    "goldMedals": 2,
+    "silverMedals": 1,
+    "bronzeMedals": 1
+  }
+}
